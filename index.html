@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html class="light scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Soukhothai by Siam</title>
+<link rel="icon" type="image/png" href="screen4.png"/>
+<link rel="shortcut icon" href="screen4.png"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#2a6865",
+                    "surface-container": "#efeee3",
+                    "inverse-primary": "#e9c176",
+                    "primary-fixed-dim": "#e9c176",
+                    "inverse-surface": "#303129",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#815430",
+                    "on-primary-fixed": "#261900",
+                    "tertiary-fixed": "#ffdcc4",
+                    "on-secondary-container": "#316e6b",
+                    "surface": "#fbfaee",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#c5a059",
+                    "secondary-fixed": "#b1eeea",
+                    "tertiary-fixed-dim": "#f5ba8e",
+                    "on-secondary-fixed-variant": "#084f4d",
+                    "on-tertiary-fixed-variant": "#653d1b",
+                    "outline": "#7f7667",
+                    "error-container": "#ffdad6",
+                    "secondary-container": "#b1eeea",
+                    "on-primary-fixed-variant": "#5d4201",
+                    "outline-variant": "#d1c5b4",
+                    "on-tertiary": "#ffffff",
+                    "on-background": "#1b1c15",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#ffdea5",
+                    "on-tertiary-fixed": "#2f1500",
+                    "error": "#ba1a1a",
+                    "background": "#fbfaee",
+                    "on-primary-container": "#4e3700",
+                    "surface-container-high": "#e9e9dd",
+                    "surface-variant": "#e4e3d7",
+                    "primary": "#775a19",
+                    "surface-tint": "#775a19",
+                    "surface-dim": "#dbdbcf",
+                    "tertiary-container": "#d19a70",
+                    "secondary-fixed-dim": "#95d1ce",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#fbfaee",
+                    "on-surface-variant": "#4e4639",
+                    "on-secondary-fixed": "#00201f",
+                    "on-surface": "#1b1c15",
+                    "on-tertiary-container": "#583211",
+                    "surface-container-highest": "#e4e3d7",
+                    "surface-container-low": "#f5f4e8",
+                    "inverse-on-surface": "#f2f1e5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Noto Serif"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .royal-ornament {
+            width: 40px;
+            height: 2px;
+            background-color: #815430;
+        }
+        body { font-family: 'Noto Serif', serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#fbfaee] shadow-[0_1px_0_0_rgba(0,0,0,0.03)]">
+<nav class="flex justify-between items-center px-12 py-6 w-full max-w-[1440px] mx-auto">
+<div class="font-serif text-2xl tracking-[0.2em] text-[#775a19] uppercase"><a href="index.html" class="flex items-center gap-4">
+<img alt="Soukhothai by Siam Logo" class="h-10 w-auto" src="screen4.png"/>
+<span class="">Soukhothai by Siam</span>
+</a></div>
+<div class="hidden md:flex items-center gap-12">
+<a class="text-[#775a19] border-b border-[#775a19] pb-1 font-serif text-lg tracking-wide hover:text-[#c5a059] transition-colors duration-300" href="#">The Experience</a>
+<a class="text-[#2a6865] font-serif text-lg tracking-wide hover:text-[#c5a059] transition-colors duration-300" href="menu.html">Menu</a>
+<a class="text-[#2a6865] font-serif text-lg tracking-wide hover:text-[#c5a059] transition-colors duration-300" href="#reservations">Reservations</a>
+</div>
+<div class="flex items-center gap-6">
+<a href="#reservations" class="hidden lg:block bg-gradient-to-r from-primary to-primary-container text-on-primary px-8 py-3 rounded-xl font-label text-sm uppercase tracking-widest hover:opacity-90 transition-opacity">
+                    Book a Table
+</a>
+<span class="material-symbols-outlined text-[#775a19] cursor-pointer" data-icon="account_circle">account_circle</span>
+</div>
+</nav>
+</header>
+<main class="pt-[92px]">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Thai Pineapple Fried Rice" class="w-full h-full object-cover" data-alt="Gourmet pineapple fried rice served in a carved pineapple shell, vibrant colors, lush tropical background, warm golden hour lighting" src="screen5.png"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface/80 via-surface/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-[1440px] mx-auto px-12 w-full">
+<div class="max-w-2xl">
+<div class="royal-ornament mb-6"></div>
+<h1 class="font-headline text-secondary text-6xl md:text-8xl leading-tight mb-8 italic">
+                        The Gilded <br/>Sanctuary
+                    </h1>
+<p class="text-on-surface-variant max-w-lg mb-12 text-lg leading-relaxed">
+                        Embark on a sensory journey where royal Thai traditions meet modern culinary artistry. Every dish tells a story of heritage, plated with the precision of a masterpiece.
+                    </p>
+<div class="flex items-center gap-8">
+<a href="menu.html" class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-10 py-4 rounded-xl font-label font-bold tracking-widest shadow-lg inline-block text-center">
+                            EXPLORE THE MENU
+</a>
+<button class="font-label text-primary hover:underline transition-all duration-300">
+                            Our Philosophy
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Heritage Section -->
+<section class="py-32 bg-surface">
+<div class="max-w-[1440px] mx-auto px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-5 order-2 lg:order-1">
+<div class="flex items-center gap-4 mb-8">
+<div class="royal-ornament"></div>
+<span class="font-label text-tertiary tracking-[0.3em] uppercase text-sm">Authenticity</span>
+</div>
+<h2 class="font-headline text-secondary text-5xl mb-8">The Art of Authenticity</h2>
+<p class="text-on-surface-variant mb-8 leading-loose text-lg">
+                            At Soukhothai by Siam, we honor the ancient techniques of the Siamese royal courts. Our chefs select only the finest kaffir lime, galangal, and hand-pressed coconut milk to recreate flavors that have vanished from the modern world.
+                        </p>
+<div class="p-8 bg-surface-container-low rounded-md border-l-4 border-primary italic text-secondary text-lg">
+                            "A culinary bridge between the golden age of Siam and the discerning palate of today."
+                        </div>
+</div>
+<div class="lg:col-span-7 order-1 lg:order-2 relative">
+<div class="relative z-10 shadow-2xl rounded-md overflow-hidden transform translate-x-4">
+<img alt="Thai Basil Stir Fry" class="w-full h-auto" data-alt="Exquisite Thai basil stir fry with a perfectly fried crispy egg, steam rising, rich dark sauce, close-up editorial food photography" src="screen7.png"/>
+</div>
+<div class="absolute -bottom-8 -left-8 w-64 h-64 bg-primary-container/20 -z-10 rounded-md"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-surface-container-low">
+<div class="max-w-[1440px] mx-auto px-12">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="relative rounded-xl overflow-hidden shadow-2xl">
+<img alt="Outdoor Terrace" class="w-full h-full object-cover" src="screen6.png"/>
+</div>
+<div>
+<div class="royal-ornament mb-6"></div>
+<h2 class="text-4xl font-headline text-secondary mb-6">Alfresco Elegance</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-8">
+Experience the gentle Bangkok breeze in our hidden terrace sanctuary. A perfect blend of nature and refinement, our patio offers an intimate setting for slow afternoons and starlit dinners.
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Gastronomy Section -->
+<section class="py-32 bg-surface-container-high">
+<div class="max-w-[1440px] mx-auto px-12">
+<div class="text-center mb-24">
+<h2 class="font-headline text-secondary text-5xl mb-4 italic">The Experience</h2>
+<p class="font-label text-primary tracking-widest uppercase text-sm">Sweet Finales &amp; Rare Delights</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 h-full md:h-[800px]">
+<div class="md:col-span-7 h-full">
+<div class="relative h-full rounded-md overflow-hidden group">
+<img alt="Thai Creme Brulee" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Velvety Thai tea infused creme brulee with a caramelized sugar crust, garnished with edible gold leaf and exotic flowers" src="screen1.png"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-8 left-8 text-surface"><h3 class="text-2xl font-headline mb-2">Royal Pineapple Rice</h3><p class="text-sm font-label uppercase tracking-widest opacity-80">Saffron-infused grains in a hand-carved vessel</p></div>
+</div>
+</div>
+<div class="md:col-span-5 grid grid-rows-2 gap-8 h-full">
+<div class="relative rounded-md overflow-hidden group">
+<img alt="Traditional Basil Mince" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Decadent dark chocolate cake with multiple layers, silky ganache, and a dusting of fine cocoa, dramatic lighting" src="screen2.png"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-6 left-6 text-surface">
+<h3 class="text-xl font-headline">Traditional Basil Mince</h3>
+</div>
+</div>
+<div class="relative rounded-md overflow-hidden group">
+<img alt="Velvet Chocolate Delight" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Handcrafted artisanal chocolate sculpted into a blooming lotus flower, delicate petals, golden dust finish" src="screen3.png"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-6 left-6 text-surface">
+<h3 class="text-xl font-headline">Velvet Chocolate Delight</h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Reservation CTA -->
+<section class="py-32 bg-surface" id="reservations">
+<div class="max-w-[1440px] mx-auto px-12">
+<div class="bg-secondary rounded-md p-16 md:p-24 relative overflow-hidden flex flex-col items-center text-center">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
+<div class="absolute bottom-0 left-0 w-96 h-96 bg-primary-container/10 rounded-full blur-3xl transform -translate-x-1/2 translate-y-1/2"></div>
+<div class="relative z-10 max-w-2xl">
+<span class="font-label text-primary-fixed tracking-[0.4em] uppercase text-xs mb-6 block">Secure Your Sanctuary</span>
+<h2 class="font-headline text-surface text-5xl mb-8">Join Us at the King's Table</h2>
+<p class="text-secondary-fixed opacity-90 mb-12 text-lg">
+                            Reservations are highly recommended for the full degustation experience. Allow us to curate your evening of Thai excellence.
+                        </p>
+<form class="w-full max-w-md mx-auto grid grid-cols-1 gap-6 mb-12">
+<div class="relative group">
+<input class="w-full bg-transparent border-b border-outline-variant py-4 px-0 text-surface placeholder:text-surface-dim focus:outline-none focus:border-primary transition-colors font-label" placeholder="Your Email Address" type="email"/>
+</div>
+</form>
+<button class="bg-primary text-on-primary px-12 py-5 rounded-xl font-label font-bold tracking-[0.2em] uppercase hover:bg-primary-container transition-all shadow-xl">
+                            Reserve Now
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#e9e9dd] py-16">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 px-12 max-w-[1440px] mx-auto">
+<div>
+<div class="font-serif text-xl tracking-widest text-[#775a19] mb-8 uppercase flex items-center"><a href="index.html" class="flex items-center gap-3">
+<img alt="Soukhothai by Siam Logo" class="h-8 w-auto" src="screen4.png"/>
+<span>Soukhothai</span>
+</a></div>
+<p class="text-[#2a6865] font-serif opacity-80 leading-relaxed">
+                    A Gilded Sanctuary in the heart of the city, bringing the regal flavors of Thailand to your table.
+                </p>
+</div>
+<div>
+<h4 class="font-label text-tertiary tracking-widest uppercase text-sm mb-6">Explore</h4>
+<ul class="space-y-4">
+<li><a class="text-[#2a6865] font-serif hover:opacity-70 transition-opacity" href="index.html">The Experience</a></li>
+<li><a class="text-[#2a6865] font-serif hover:opacity-70 transition-opacity" href="menu.html">Menu</a></li>
+<li><a class="text-[#2a6865] font-serif hover:opacity-70 transition-opacity" href="#reservations">Reservations</a></li>
+<li><a class="text-[#2a6865] font-serif hover:opacity-70 transition-opacity" href="#">Private Events</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label text-tertiary tracking-widest uppercase text-sm mb-6">Contact</h4>
+<ul class="space-y-4">
+<li><a class="text-[#2a6865] font-serif hover:opacity-70 transition-opacity" href="#">Contact Us</a></li>
+<li><a class="text-[#2a6865] font-serif hover:opacity-70 transition-opacity" href="#">Press Kit</a></li>
+<li class="text-[#2a6865] font-serif opacity-80">123 Sanctuary Way, <br/>Bangkok, Thailand</li>
+</ul>
+</div>
+<div>
+<h4 class="font-label text-tertiary tracking-widest uppercase text-sm mb-6">Newsletter</h4>
+<p class="text-[#2a6865] font-serif mb-6 text-sm">Join the inner circle for exclusive event invitations.</p>
+<div class="flex">
+<input class="bg-surface/50 border-none px-4 py-2 w-full focus:ring-1 focus:ring-primary rounded-l-md text-sm" placeholder="Email" type="text"/>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-r-md"><span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span></button>
+</div>
+</div>
+</div>
+<div class="max-w-[1440px] mx-auto px-12 mt-16 pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-[#2a6865] font-serif text-sm opacity-60">© 2024 Soukhothai by Siam. A Gilded Sanctuary.</p>
+<div class="flex gap-8">
+<a class="text-[#2a6865] font-serif text-sm opacity-60 hover:text-primary" href="#">Privacy Policy</a>
+<a class="text-[#2a6865] font-serif text-sm opacity-60 hover:text-primary" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</body>
+</html>

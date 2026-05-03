@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html class="light scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Menu - Soukhothai by Siam</title>
+<link rel="icon" type="image/png" href="screen4.png"/>
+<link rel="shortcut icon" href="screen4.png"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#d19a70",
+                        "surface-container-low": "#f5f4e8",
+                        "surface-dim": "#dbdbcf",
+                        "secondary-fixed": "#b1eeea",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#efeee3",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#2a6865",
+                        "on-tertiary-container": "#583211",
+                        "inverse-primary": "#e9c176",
+                        "on-primary-container": "#4e3700",
+                        "surface-container-high": "#e9e9dd",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#815430",
+                        "tertiary-fixed-dim": "#f5ba8e",
+                        "tertiary-fixed": "#ffdcc4",
+                        "secondary-container": "#b1eeea",
+                        "on-error": "#ffffff",
+                        "primary-container": "#c5a059",
+                        "on-secondary-fixed-variant": "#084f4d",
+                        "background": "#fbfaee",
+                        "surface-container-highest": "#e4e3d7",
+                        "on-background": "#1b1c15",
+                        "inverse-surface": "#303129",
+                        "on-tertiary-fixed-variant": "#653d1b",
+                        "surface-tint": "#775a19",
+                        "secondary-fixed-dim": "#95d1ce",
+                        "primary-fixed-dim": "#e9c176",
+                        "on-secondary-fixed": "#00201f",
+                        "outline": "#7f7667",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#4e4639",
+                        "on-primary-fixed-variant": "#5d4201",
+                        "on-primary-fixed": "#261900",
+                        "on-surface": "#1b1c15",
+                        "on-tertiary-fixed": "#2f1500",
+                        "on-secondary-container": "#316e6b",
+                        "outline-variant": "#d1c5b4",
+                        "inverse-on-surface": "#f2f1e5",
+                        "surface-bright": "#fbfaee",
+                        "primary-fixed": "#ffdea5",
+                        "surface": "#fbfaee",
+                        "surface-variant": "#e4e3d7",
+                        "primary": "#775a19",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif", "serif"],
+                        "body": ["Noto Serif", "serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+        body { font-family: 'Noto Serif', serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased min-h-screen pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#fbfaee] shadow-[0_1px_0_0_rgba(0,0,0,0.03)]">
+<nav class="flex justify-between items-center px-12 py-6 w-full max-w-[1440px] mx-auto">
+<div class="font-serif text-2xl tracking-[0.2em] text-[#775a19] uppercase"><a href="index.html" class="flex items-center gap-4">
+<img alt="Soukhothai by Siam Logo" class="h-10 w-auto" src="screen4.png"/>
+<span>Soukhothai by Siam</span>
+</a></div>
+<div class="hidden md:flex items-center gap-12">
+<a class="text-[#2a6865] font-serif text-lg tracking-wide hover:text-[#c5a059] transition-colors duration-300" href="index.html">The Experience</a>
+<a class="text-[#775a19] border-b border-[#775a19] pb-1 font-serif text-lg tracking-wide hover:text-[#c5a059] transition-colors duration-300" href="menu.html">Menu</a>
+<a class="text-[#2a6865] font-serif text-lg tracking-wide hover:text-[#c5a059] transition-colors duration-300" href="index.html#reservations">Reservations</a>
+</div>
+<div class="flex items-center gap-6">
+<a href="index.html#reservations" class="hidden lg:block bg-gradient-to-r from-primary to-primary-container text-on-primary px-8 py-3 rounded-xl font-label text-sm uppercase tracking-widest hover:opacity-90 transition-opacity">
+                    Book a Table
+</a>
+<span class="material-symbols-outlined text-[#775a19] cursor-pointer" data-icon="account_circle">account_circle</span>
+</div>
+</nav>
+</header>
+<main class="pt-[92px] px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Hero Introduction -->
+<section class="py-16 md:py-24 max-w-3xl mx-auto text-center space-y-8">
+<h1 class="font-headline text-5xl md:text-7xl text-secondary tracking-widest font-bold">The Curated Canvas</h1>
+<p class="font-body text-xl md:text-2xl text-on-surface-variant leading-relaxed opacity-90">
+                A passage through the forgotten recipes of ancient Siam, reimagined for the modern palate. Each dish is a delicate balance of sweet, heat, and heritage.
+            </p>
+<div class="h-0.5 w-10 bg-tertiary mx-auto mt-8"></div>
+</section>
+<!-- Appetizers -->
+<section class="py-16">
+<div class="flex items-center gap-4 mb-16">
+<div class="h-0.5 w-10 bg-tertiary"></div>
+<h2 class="font-headline text-3xl md:text-4xl text-secondary tracking-wider">Preludes</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-24">
+<div class="relative group">
+<div class="aspect-[4/5] overflow-hidden rounded-lg bg-surface-container-low relative z-10 w-5/6">
+<img alt="Grilled Prawns" class="w-full h-full object-cover" data-alt="close-up of succulent grilled giant river prawns with fresh herbs and a vibrant citrus glaze on dark ceramic plate" src="screen10.png"/>
+</div>
+<div class="bg-surface-container-lowest p-8 absolute bottom-0 right-0 w-3/4 z-20 transform translate-y-12 translate-x-4 shadow-[0_32px_64px_rgba(27,28,21,0.05)]">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline text-2xl text-on-surface">Royal River Prawns</h3>
+<span class="font-label text-lg font-medium text-primary">฿ 850</span>
+</div>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                            Charcoal-grilled giant prawns basted in wild honey and lemongrass, served with a fiery green nam jim seafood sauce.
+                        </p>
+</div>
+</div>
+<div class="relative group mt-12 md:mt-32">
+<div class="aspect-[4/5] overflow-hidden rounded-lg bg-surface-container-low relative z-10 w-5/6 ml-auto">
+<img alt="Wood Ear Mushroom &amp; Beef Salad" class="w-full h-full object-cover" data-alt="vibrant thai salad with crispy pork belly pieces, fresh mint, red onion, and chili on a celadon green plate" src="screen11.png"/>
+</div>
+<div class="bg-surface-container-lowest p-8 absolute bottom-0 left-0 w-3/4 z-20 transform translate-y-12 -translate-x-4 shadow-[0_32px_64px_rgba(27,28,21,0.05)]">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline text-2xl text-on-surface">Yum Nua Yang</h3>
+<span class="font-label text-lg font-medium text-primary">฿ 520</span>
+</div>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                            Grilled beef tossed with wild wood ear mushrooms, fresh herbs, and a spicy lime dressing.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Signature Mains -->
+<section class="py-24 mt-16">
+<div class="flex items-center gap-4 mb-16 justify-end text-right">
+<h2 class="font-headline text-3xl md:text-4xl text-secondary tracking-wider">The Main Act</h2>
+<div class="h-0.5 w-10 bg-tertiary"></div>
+</div>
+<div class="space-y-32">
+<div class="flex flex-col md:flex-row items-center gap-12">
+<div class="w-full md:w-1/2 md:pr-12">
+<div class="flex justify-between items-end mb-6">
+<h3 class="font-headline text-3xl text-on-surface">Hokkaido Scallop Pad Thai</h3>
+<span class="font-label text-xl font-medium text-primary">฿ 1,100</span>
+</div>
+<p class="font-body text-on-surface-variant text-lg leading-relaxed mb-8">
+                            Our refined take on the classic. Hand-cut rice noodles wok-tossed with tamarind reduction, wrapped in a delicate egg net, and crowned with pan-seared Hokkaido scallops.
+                        </p>
+<button class="font-label text-sm uppercase tracking-wider text-primary border-b border-primary pb-1 hover:text-secondary hover:border-secondary transition-colors">
+                            Add to Order
+                        </button>
+</div>
+<div class="w-full md:w-1/2">
+<div class="aspect-square overflow-hidden rounded-full bg-surface-container-low shadow-[0_32px_64px_rgba(27,28,21,0.05)]">
+<img alt="Pad Thai" class="w-full h-full object-cover" data-alt="elegant presentation of pad thai noodles wrapped in a delicate egg net topped with large seared scallops on a dark textured plate" src="screen9.png"/>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row-reverse items-center gap-12">
+<div class="w-full md:w-1/2 md:pl-12">
+<div class="flex justify-between items-end mb-6">
+<h3 class="font-headline text-3xl text-on-surface">Sapparod Fried Rice</h3>
+<span class="font-label text-xl font-medium text-primary">฿ 650</span>
+</div>
+<p class="font-body text-on-surface-variant text-lg leading-relaxed mb-8">
+                            Jasmine rice baked inside a hollowed sweet pineapple, enriched with yellow curry spice, cashews, raisins, and tender crab meat. A symphony of textures.
+                        </p>
+<button class="font-label text-sm uppercase tracking-wider text-primary border-b border-primary pb-1 hover:text-secondary hover:border-secondary transition-colors">
+                            Add to Order
+                        </button>
+</div>
+<div class="w-full md:w-1/2">
+<div class="aspect-[16/9] overflow-hidden rounded-xl bg-surface-container-low shadow-[0_32px_64px_rgba(27,28,21,0.05)]">
+<img alt="Pineapple Rice" class="w-full h-full object-cover" data-alt="vibrant yellow pineapple fried rice served beautifully inside a carved fresh pineapple half garnished with cashews and cilantro" src="screen12.png"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Desserts -->
+<section class="py-24">
+<div class="flex items-center gap-4 mb-16 text-center justify-center">
+<div class="h-0.5 w-10 bg-tertiary"></div>
+<h2 class="font-headline text-3xl md:text-4xl text-secondary tracking-wider">Sweet Finales</h2>
+<div class="h-0.5 w-10 bg-tertiary"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+<div class="bg-surface-container-low p-8 rounded-xl flex flex-col items-center text-center group hover:bg-surface-container transition-colors duration-500">
+<div class="w-48 h-48 rounded-full overflow-hidden mb-8 border-4 border-surface-container-lowest -mt-20 shadow-[0_16px_32px_rgba(27,28,21,0.05)]">
+<img alt="Chocolate Delight" class="w-full h-full object-cover" data-alt="rich dark chocolate mousse tartlet with gold leaf garnish and a dusting of cocoa powder on a minimalist white plate" src="screen3.png"/>
+</div>
+<h3 class="font-headline text-2xl text-on-surface mb-2">Midnight Cocoa Velvet</h3>
+<span class="font-label text-lg font-medium text-primary mb-4">฿ 380</span>
+<p class="font-body text-on-surface-variant">
+                        Single-origin Chiang Mai dark chocolate ganache, infused with a whisper of dried chili, set in a crisp sesame tart shell.
+                    </p>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl flex flex-col items-center text-center group hover:bg-surface-container transition-colors duration-500 mt-16 md:mt-0">
+<div class="w-48 h-48 rounded-full overflow-hidden mb-8 border-4 border-surface-container-lowest -mt-20 shadow-[0_16px_32px_rgba(27,28,21,0.05)]">
+<img alt="Thai Tea Brulee" class="w-full h-full object-cover" data-alt="classic creme brulee but with the distinct orange hue of thai iced tea in a shallow ceramic ramekin with a caramelized sugar top" src="screen8.png"/>
+</div>
+<h3 class="font-headline text-2xl text-on-surface mb-2">Cha Yen Brûlée</h3>
+<span class="font-label text-lg font-medium text-primary mb-4">฿ 320</span>
+<p class="font-body text-on-surface-variant">
+                        The beloved street-side Thai milk tea transformed into a rich, silky custard beneath a shatteringly crisp caramelized sugar crust.
+                    </p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-[#fbfaee]/90 backdrop-blur-md dark:bg-[#1b1c15]/90 border-t border-[#e9e9dd]/15 z-50 shadow-[0_-4px_32px_rgba(27,28,21,0.05)]">
+<a class="flex flex-col items-center justify-center text-[#775a19] opacity-60 hover:opacity-100 scale-95 duration-200" href="index.html">
+<span class="material-symbols-outlined mb-1 text-[20px]" data-icon="home">home</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-tighter">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#2a6865] text-[#ffffff] rounded-full px-5 py-2 scale-95 duration-200" href="menu.html">
+<span class="material-symbols-outlined mb-1 text-[20px]" data-icon="restaurant_menu">restaurant_menu</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-tighter">Menu</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#775a19] opacity-60 hover:opacity-100 scale-95 duration-200" href="index.html#reservations">
+<span class="material-symbols-outlined mb-1 text-[20px]" data-icon="calendar_month">calendar_month</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-tighter">Reserve</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#775a19] opacity-60 hover:opacity-100 scale-95 duration-200" href="#">
+<span class="material-symbols-outlined mb-1 text-[20px]" data-icon="person">person</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-tighter">Account</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="w-full py-16 px-8 flex flex-col md:flex-row justify-between items-center gap-8 bg-[#e9e9dd] dark:bg-[#12120e] tonal-shift-recessed flat no-shadows mt-12 md:mt-24">
+<div class="font-serif text-lg text-[#2a6865]">
+            Soukhothai by Siam
+        </div>
+<nav class="flex flex-wrap justify-center gap-6 font-['Noto_Serif'] text-sm tracking-wide">
+<a class="text-[#1b1c15] opacity-60 hover:underline decoration-[#c5a059] underline-offset-8 ease-in-out transition-all" href="index.html">The Estate</a>
+<a class="text-[#775a19] font-semibold hover:underline decoration-[#c5a059] underline-offset-8 ease-in-out transition-all" href="menu.html">Curated Menu</a>
+<a class="text-[#1b1c15] opacity-60 hover:underline decoration-[#c5a059] underline-offset-8 ease-in-out transition-all" href="index.html#reservations">Reservations</a>
+<a class="text-[#1b1c15] opacity-60 hover:underline decoration-[#c5a059] underline-offset-8 ease-in-out transition-all" href="#">Privacy</a>
+</nav>
+<div class="text-[#775a19] dark:text-[#c5a059] font-['Noto_Serif'] text-sm tracking-wide">
+            © 2024 Soukhothai by Siam Sanctuary.
+        </div>
+</footer>
+</body>
+</html>
